@@ -9,11 +9,23 @@ To write a Python program that defines a function which accepts two values and r
 3. Print the result of the modulo operation.
 4. Get two integer inputs from the user.
 5. Call the `result` function with the user-provided values.
-
+6. 
 ## 🧾 Program
 
-Add code Here
+```
+def result(a, b):
+    modulo_value = a % b
+    return modulo_value
+
+a=int(input())
+b=int(input())
+print("modulo is", result(a, b))
+
+```
 
 ## Output
+<img width="710" height="397" alt="image" src="https://github.com/user-attachments/assets/8936db05-8cc8-4aa6-87b4-38b74e5d3ba6" />
+
 
 ## Result
+Thus,the Python program that defines a function which accepts two values and returns their modulo using the % operator is created successfully.
